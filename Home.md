@@ -27,5 +27,5 @@ That training data should focus on the eight emotional extremes of: (NDS)
 
 To prove the neurotransmitter model one would train a sentiment model on seven of the above states. If the trained sentiment model is able to accurately predict the eighth state, for all combination of seven states, the neurotransmitter model may be considered accurate.
 
-![heim_cube_of_emotion](https://en.wikiversity.org/wiki/Motivation_and_emotion/Book/2017/Neurotransmitters_and_emotion#/media/File:L%C3%B6vheim_cube_of_emotion.svg)
+![heim_cube_of_emotion](https://upload.wikimedia.org/wikipedia/commons/6/6e/L%C3%B6vheim_cube_of_emotion.svg)
 
