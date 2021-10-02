@@ -29,3 +29,7 @@ To prove the neurotransmitter model one would train a sentiment model on seven o
 
 ![heim_cube_of_emotion](https://upload.wikimedia.org/wikipedia/commons/6/6e/L%C3%B6vheim_cube_of_emotion.svg)
 
+Other items to classify for:
+* Humor
+* Sarcasm
+
