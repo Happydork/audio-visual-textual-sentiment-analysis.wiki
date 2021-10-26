@@ -35,7 +35,7 @@ Other items to classify for:
 
 Featurization:
 * Audio Sample
-** Average pitch
+**Average pitch
 ** STD of pitch
 ** Slope of pitch
 ** Normalized STD of volume
