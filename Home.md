@@ -61,10 +61,10 @@ Featurization:
 
 Data:
 I was thinking of training a model off of (good) actors speech as it should be the cleanest signal 
-*Pull the audio from YouTube clips 
-*Pull closed caption info info from clips
-*Text to speech from audio
-*Run CC against a transformer to check for accurate CC representation
-*Run text2speech against a transformer to check for accurate CC representation
-*Clean or toss error laden data  
+* Pull the audio from YouTube clips 
+* Pull closed caption info info from clips
+* Text to speech from audio
+* Run CC against a transformer to check for accurate CC representation
+* Run text2speech against a transformer to check for accurate CC representation
+* Clean or toss error laden data  
 
