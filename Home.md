@@ -36,28 +36,28 @@ Other items to classify for:
 Featurization:
 * Audio Sample
   * Average pitch
-** STD of pitch
-** Slope of pitch
-** Normalized STD of volume
-** Slope of volume
-** Average speed of words
-** STD of speed of words
-** Slope of speed of words
-** Average length of pauses
-** STD of length of pauses
-** Slope of length of pauses
+  * STD of pitch
+  * Slope of pitch
+  * Normalized STD of volume
+  * Slope of volume
+  * Average speed of words
+  * STD of speed of words
+  * Slope of speed of words
+  * Average length of pauses
+  * STD of length of pauses
+  * Slope of length of pauses
 * Speaker
-** Average pitch
-** STD of pitch
-** Slope of pitch
-** Normalized STD of volume
-** Slope of volume
-** Average speed of words
-** STD of speed of words
-** Slope of speed of words
-** Average length of pauses
-** STD of length of pauses
-** Slope of length of pauses
+  * Average pitch
+  * STD of pitch
+  * Slope of pitch
+  * Normalized STD of volume
+  * Slope of volume
+  * Average speed of words
+  * STD of speed of words
+  * Slope of speed of words
+  * Average length of pauses
+  * STD of length of pauses
+  * Slope of length of pauses
 
 Data:
 I was thinking of training a model off of (good) actors speech as it should be the cleanest signal 
