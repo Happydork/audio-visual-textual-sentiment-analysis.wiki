@@ -33,3 +33,38 @@ Other items to classify for:
 * Humor
 * Sarcasm
 
+Featurization:
+* Audio Sample
+** Average pitch
+** STD of pitch
+** Slope of pitch
+** Normalized STD of volume
+** Slope of volume
+** Average speed of words
+** STD of speed of words
+** Slope of speed of words
+** Average length of pauses
+** STD of length of pauses
+** Slope of length of pauses
+* Speaker
+** Average pitch
+** STD of pitch
+** Slope of pitch
+** Normalized STD of volume
+** Slope of volume
+** Average speed of words
+** STD of speed of words
+** Slope of speed of words
+** Average length of pauses
+** STD of length of pauses
+** Slope of length of pauses
+
+Data:
+I was thinking of training a model off of (good) actors speech as it should be the cleanest signal 
+*Pull the audio from YouTube clips 
+*Pull closed caption info info from clips
+*Text to speech from audio
+*Run CC against a transformer to check for accurate CC representation
+*Run text2speech against a transformer to check for accurate CC representation
+*Clean or toss error laden data  
+
