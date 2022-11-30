@@ -12,7 +12,7 @@ If this model is correct, there should exist a trainable model which would be ab
 
 From film and tv, I should be able to obtain training data including:
 * Text
-* Tone
+* Tone - [Kaggle Dataset](https://www.kaggle.com/datasets/uwrfkaggler/ravdess-emotional-speech-audio)
 * Body Language
 
 That training data should focus on the eight emotional extremes of: (NDS)
