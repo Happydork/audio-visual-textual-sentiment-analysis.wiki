@@ -6,7 +6,8 @@ The core neurotransmitters:
 * Norepinephrine/Noradrenaline – Stress
 * Dopamine – Reward
 * Serotonin – Punishment
-* Fourth: GABA – Inhibition/Intensity?
+
+* Fourth: GABA – Inhibition/Intensity? - Doesn't fit into model, but might be useful for Sarcasm & Humor Identification 
 
 If this model is correct, there should exist a trainable model which would be able to identify the levels of these neurotransmitters within the person communicating. 
 
